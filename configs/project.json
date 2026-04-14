@@ -9,7 +9,8 @@
     "seo",
     "analytics"
   ],
-  "accent": "#e76f51",
+  "accent": "#c82cac",
+  "secondary_accent": "#9c2ca9",
   "dashboard_metrics": [
     {
       "label": "North Star",
@@ -44,5 +45,52 @@
     "The primary value proposition is: Measure content reach, conversion impact, and topic-level efficiency across channels.",
     "Recommended operating model: ship a small API, add observability, validate outputs with stakeholder review, and monitor the top business KPI every week.",
     "Typical stakeholders include analytics, operations, product, and leadership teams working on content, seo, analytics."
+  ],
+  "app_archetype": "copilot",
+  "ui_profile": {
+    "layout": "console",
+    "surface": "sand",
+    "font_stack": "\"DM Sans\", \"Segoe UI\", sans-serif",
+    "radius": 21,
+    "shadow": 61,
+    "eyebrow_style": "outline",
+    "module_columns": 3,
+    "hero_align": "split",
+    "headline_mode": "normal"
+  },
+  "app_modules": [
+    {
+      "label": "Workflow 01",
+      "title": "Routing Simulator",
+      "description": "Preview how a request gets prioritized or routed through the workflow.",
+      "endpoint": "/score",
+      "input_mode": "json",
+      "cta": "Simulate Route",
+      "prefill": "{\n  \"features\": {\n    \"current_conversion\": 0.15,\n    \"baseline_conversion\": 0.12,\n    \"volume\": 1900,\n    \"segment\": \"new_users\"\n  }\n}",
+      "hint": "Routing score and top signals will appear here.",
+      "span": "normal"
+    },
+    {
+      "label": "Workflow 02",
+      "title": "Operator Brief",
+      "description": "Generate a concise recommended action set for the current workflow state.",
+      "endpoint": "/recommend",
+      "input_mode": "json",
+      "cta": "Generate Brief",
+      "prefill": "{\n  \"prompt\": \"Recommend the next best action for Content Performance Intelligence.\",\n  \"features\": {\n    \"current_conversion\": 0.15,\n    \"baseline_conversion\": 0.12,\n    \"volume\": 1900,\n    \"segment\": \"new_users\"\n  },\n  \"metrics\": {\n    \"acquisition\": 40.2,\n    \"activation\": 40.0,\n    \"retention\": 52.4,\n    \"revenue\": 84.4\n  }\n}",
+      "hint": "Operator brief and recommended actions will appear here.",
+      "span": "wide"
+    },
+    {
+      "label": "Workflow 03",
+      "title": "Grounded Prompt",
+      "description": "Ask a targeted question and inspect the support context behind the answer.",
+      "endpoint": "/query",
+      "input_mode": "text",
+      "cta": "Run Prompt",
+      "prefill": "What is the top priority recommendation for Content Performance Intelligence?",
+      "hint": "Grounded answer and context excerpts will appear here.",
+      "span": "normal"
+    }
   ]
 }
