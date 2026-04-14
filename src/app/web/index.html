@@ -1,0 +1,80 @@
+
+        <!doctype html>
+        <html lang="en">
+        <head>
+          <meta charset="utf-8">
+          <meta name="viewport" content="width=device-width, initial-scale=1">
+          <title>Content Performance Intelligence</title>
+          <link rel="stylesheet" href="./styles.css">
+          <style>:root { --accent: #e76f51; }</style>
+        </head>
+        <body>
+          <div class="page">
+            <section class="hero">
+              <div class="panel hero-copy">
+                <span class="eyebrow">Analytics Application</span>
+                <h1 id="project-title">Content Performance Intelligence</h1>
+                <p id="project-summary" class="lead">Measure content reach, conversion impact, and topic-level efficiency across channels.</p>
+                <ul id="project-tags" class="tag-list">
+                  <li>content</li><li>seo</li><li>analytics</li>
+                </ul>
+              </div>
+              <div class="panel hero-side">
+                <div class="metric-grid">
+                  <article class='card'><span>North Star</span><strong>85</strong><em>+7.1%</em></article>
+<article class='card'><span>Variance</span><strong>8%</strong><em>-1.8%</em></article>
+<article class='card'><span>Decision Cycle</span><strong>2d</strong><em>-0.5d</em></article>
+                </div>
+                <div class="mini-grid">
+                  <article class='mini-card'><span>Project Type</span><strong>ANALYTICS</strong></article><article class='mini-card'><span>Domain</span><strong>Growth Analytics</strong></article><article class='mini-card'><span>Interface</span><strong>FastAPI + Browser UI</strong></article><article class='mini-card'><span>Deployment</span><strong>Docker + CI</strong></article>
+                </div>
+              </div>
+            </section>
+            <section class="app-grid">
+              <article class="panel module">
+                <div class="module-header">
+                  <span>Application 01</span>
+                  <h2>Opportunity Scoring</h2>
+                  <p>Estimate which operating scenario deserves the next action.</p>
+                </div>
+                <textarea id="score-input"></textarea>
+                <div class="button-row">
+                  <button id="run-score">Run Scoring</button>
+                  <button id="load-defaults" class="secondary" type="button">Reload Defaults</button>
+                </div>
+                <pre id="score-output"></pre>
+              </article>
+              <article class="panel module">
+                <div class="module-header">
+                  <span>Application 02</span>
+                  <h2>Metric Delta Review</h2>
+                  <p>Compare scenario metrics and translate variance into a concise decision note.</p>
+                </div>
+                <textarea id="analyze-input"></textarea>
+                <div class="button-row">
+                  <button id="run-analyze">Run Analysis</button>
+                </div>
+                <pre id="analyze-output"></pre>
+              </article>
+              <article class="panel module">
+                <div class="module-header">
+                  <span>Application 03</span>
+                  <h2>Decision Assistant</h2>
+                  <p>Ask for a recommendation using the embedded project knowledge base.</p>
+                </div>
+                <textarea id="query-input" class="query-input"></textarea>
+                <div class="button-row">
+                  <button id="run-query">Run Query</button>
+                </div>
+                <pre id="query-output"></pre>
+              </article>
+            </section>
+            <footer class="footer">
+              <span>Data Science + AI + LLM + RAG Portfolio</span>
+              <span>content-performance-intelligence</span>
+            </footer>
+          </div>
+          <script id="bootstrap-data" type="application/json">{"project": {"slug": "content-performance-intelligence", "title": "Content Performance Intelligence", "project_type": "analytics", "domain": "Growth Analytics", "summary": "Measure content reach, conversion impact, and topic-level efficiency across channels.", "tags": ["content", "seo", "analytics"]}, "sample_features": {"current_conversion": 0.15, "baseline_conversion": 0.12, "volume": 1900, "segment": "new_users"}, "sample_metrics": {"acquisition": 40.2, "activation": 40.0, "retention": 52.4, "revenue": 84.4}, "sample_query": "What is the top priority recommendation?", "knowledge_base": ["Content Performance Intelligence is positioned as a Growth Analytics starter that emphasizes fast iteration, clear documentation, and production-friendly interfaces.", "The primary value proposition is: Measure content reach, conversion impact, and topic-level efficiency across channels.", "Recommended operating model: ship a small API, add observability, validate outputs with stakeholder review, and monitor the top business KPI every week.", "Typical stakeholders include analytics, operations, product, and leadership teams working on content, seo, analytics."], "dashboard_metrics": [{"label": "North Star", "value": "85", "delta": "+7.1%"}, {"label": "Variance", "value": "8%", "delta": "-1.8%"}, {"label": "Decision Cycle", "value": "2d", "delta": "-0.5d"}]}</script>
+          <script src="./app.js"></script>
+        </body>
+        </html>
