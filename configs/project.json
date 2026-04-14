@@ -1,0 +1,48 @@
+{
+  "slug": "content-performance-intelligence",
+  "title": "Content Performance Intelligence",
+  "project_type": "analytics",
+  "domain": "Growth Analytics",
+  "summary": "Measure content reach, conversion impact, and topic-level efficiency across channels.",
+  "tags": [
+    "content",
+    "seo",
+    "analytics"
+  ],
+  "accent": "#e76f51",
+  "dashboard_metrics": [
+    {
+      "label": "North Star",
+      "value": "85",
+      "delta": "+7.1%"
+    },
+    {
+      "label": "Variance",
+      "value": "8%",
+      "delta": "-1.8%"
+    },
+    {
+      "label": "Decision Cycle",
+      "value": "2d",
+      "delta": "-0.5d"
+    }
+  ],
+  "sample_features": {
+    "current_conversion": 0.15,
+    "baseline_conversion": 0.12,
+    "volume": 1900,
+    "segment": "new_users"
+  },
+  "sample_metrics": {
+    "acquisition": 40.2,
+    "activation": 40.0,
+    "retention": 52.4,
+    "revenue": 84.4
+  },
+  "knowledge_base": [
+    "Content Performance Intelligence is positioned as a Growth Analytics starter that emphasizes fast iteration, clear documentation, and production-friendly interfaces.",
+    "The primary value proposition is: Measure content reach, conversion impact, and topic-level efficiency across channels.",
+    "Recommended operating model: ship a small API, add observability, validate outputs with stakeholder review, and monitor the top business KPI every week.",
+    "Typical stakeholders include analytics, operations, product, and leadership teams working on content, seo, analytics."
+  ]
+}
